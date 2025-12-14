@@ -1,0 +1,43 @@
+table{
+    padding: 1px 1px;
+    border-radius: 5px;
+    background: linear-gradient(to top, rgb(245, 16, 16), rgb(237, 216, 216));
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    
+}
+td{
+    padding: 5px;
+}
+div{
+    background: linear-gradient(to top, rgb(235, 238, 237), rgb(237, 225, 225));
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+    padding-bottom: 5px;
+    padding-right: 5px;
+    padding-left: 5px;
+    border: solid;
+    border-radius: 5px;
+    border-style:inherit;
+    height: 250px;
+    width: 350px;
+
+}
+a{
+    padding-bottom: 5;
+    color: rgb(10, 11, 11);
+    background-color: rgb(238, 241, 244);
+}
+h1{
+    font-style: initial;
+    font-display:unset;
+}
+p{
+    padding: 5px;
+}
+button{
+    border-style: hidden;
+}
+*{
+    marging
+}

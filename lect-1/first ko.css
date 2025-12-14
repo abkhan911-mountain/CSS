@@ -1,0 +1,29 @@
+h1{
+    font-size: 60px;
+    border: solid;
+    border-top-style: dotted;
+    border-bottom-style:dashed;
+    border-bottom-color: rgb(187, 208, 237);
+    border-left-style:double;
+    border-left-width: 10px;
+    border-left-color:rgb(187, 208, 237);
+    border-right-style:inherit;
+    border-radius: 10px;
+    color: #3a300d;
+}
+noob{
+    font-size: 30px;
+    border: solid;
+    border-top-style:hidden;
+    border-radius: 10px;
+    padding: 5px;
+}
+body{
+    background:linear-gradient(to top,rgb(209,196,196),rgb(124, 103, 103));
+    background-repeat:no-repeat;
+    background-attachment: fixed;
+}
+#paragraph-one{
+    border-radius: 10px;
+    border-
+} 
